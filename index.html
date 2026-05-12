@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vallence Store | Terra Legacy by Vallence</title>
+    <meta
+      name="description"
+      content="Vallence Store online. Conheca a colecao Terra Legacy by Vallence: elegancia moldada pela essencia."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Cabecalho da loja">
+      <a class="brand" href="#inicio" aria-label="Vallence Store">
+        <img src="assets/round-logo.png" alt="" />
+        <span>
+          <strong>Vallence</strong>
+          <small>Store</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegacao principal">
+        <a href="#colecao">Colecao</a>
+        <a href="#qualidade">Qualidade</a>
+        <a href="#envio">Envio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button class="cart-button" type="button" data-cart-open aria-label="Abrir carrinho">
+        <span class="cart-icon" aria-hidden="true">Bag</span>
+        <span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-label="Colecao Terra Legacy">
+        <div class="hero-slider" aria-hidden="true">
+          <img class="is-active" src="assets/terra-legacy-brown.png" alt="" data-hero-slide />
+          <img src="assets/terra-legacy-sand.png" alt="" data-hero-slide />
+          <img src="assets/terra-legacy-white.png" alt="" data-hero-slide />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Somente online</p>
+          <h1>Terra Legacy by Vallence</h1>
+          <p>Elegancia moldada pela essencia.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#colecao">Comprar agora</a>
+            <a class="button secondary" href="#envio">Calcular frete</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro band">
+        <div class="section-copy">
+          <p class="eyebrow">Drop online</p>
+          <h2>Uma colecao essencial em tons naturais, com modelagem oversized e identidade Vallence.</h2>
+        </div>
+        <div class="intro-grid">
+          <article>
+            <span>01</span>
+            <h3>Algodao premium</h3>
+            <p>Toque macio, estrutura encorpada e caimento firme para uso diario.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Tamanhos P ao GG</h3>
+            <p>Todas as cores estao disponiveis nos tamanhos P, M, G e GG.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Entrega Sedex</h3>
+            <p>Frete simulado por CEP com prazo estimado para finalizar o pedido online.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="collection" id="colecao" aria-label="Colecao Terra Legacy by Vallence">
+        <div class="section-heading">
+          <p class="eyebrow">Terra Legacy by Vallence</p>
+          <h2>Elegancia moldada pela essencia.</h2>
+          <p>Escolha sua cor, selecione o tamanho e monte seu pedido na sacola.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-product="Camiseta Terra Legacy Brown" data-price="149.90">
+            <div class="product-media">
+              <img src="assets/terra-legacy-brown.png" alt="Camiseta Terra Legacy Brown frente e costas" />
+            </div>
+            <div class="product-info">
+              <p>Terra</p>
+              <h3>Camiseta Terra Legacy Brown</h3>
+              <span>R$ 149,90</span>
+              <label>
+                Tamanho
+                <select data-size aria-label="Tamanho da Camiseta Terra Legacy Brown">
+                  <option value="P">P</option>
+                  <option value="M">M</option>
+                  <option value="G">G</option>
+                  <option value="GG">GG</option>
+                </select>
+              </label>
+              <button type="button" data-add-cart>Adicionar</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product="Camiseta Terra Legacy Sand" data-price="149.90">
+            <div class="product-media">
+              <img src="assets/terra-legacy-sand.png" alt="Camiseta Terra Legacy Sand frente e costas" />
+            </div>
+            <div class="product-info">
+              <p>Areia</p>
+              <h3>Camiseta Terra Legacy Sand</h3>
+              <span>R$ 149,90</span>
+              <label>
+                Tamanho
+                <select data-size aria-label="Tamanho da Camiseta Terra Legacy Sand">
+                  <option value="P">P</option>
+                  <option value="M">M</option>
+                  <option value="G">G</option>
+                  <option value="GG">GG</option>
+                </select>
+              </label>
+              <button type="button" data-add-cart>Adicionar</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product="Camiseta Terra Legacy White" data-price="149.90">
+            <div class="product-media">
+              <img src="assets/terra-legacy-white.png" alt="Camiseta Terra Legacy White frente e costas" />
+            </div>
+            <div class="product-info">
+              <p>Branco</p>
+              <h3>Camiseta Terra Legacy White</h3>
+              <span>R$ 149,90</span>
+              <label>
+                Tamanho
+                <select data-size aria-label="Tamanho da Camiseta Terra Legacy White">
+                  <option value="P">P</option>
+                  <option value="M">M</option>
+                  <option value="G">G</option>
+                  <option value="GG">GG</option>
+                </select>
+              </label>
+              <button type="button" data-add-cart>Adicionar</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="quality band" id="qualidade">
+        <div class="quality-image">
+          <img src="assets/terra-legacy-sand.png" alt="Camiseta Terra Legacy Sand com assinatura Vallence" />
+        </div>
+        <div class="quality-copy">
+          <p class="eyebrow">Acabamento</p>
+          <h2>Uma camiseta para vestir identidade, nao so uma estampa.</h2>
+          <ul>
+            <li>Algodao premium com conforto e durabilidade.</li>
+            <li>Modelagem oversized com caimento streetwear.</li>
+            <li>Monograma VS no peito e assinatura Vallence nas costas.</li>
+            <li>Paleta Brown, Sand e White para combinar com qualquer rotina.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="shipping" id="envio">
+        <div class="section-heading">
+          <p class="eyebrow">Entrega online</p>
+          <h2>Frete Sedex simulado por CEP.</h2>
+          <p>Use a sacola para calcular o frete. A verificacao consulta o CEP e apresenta uma estimativa ficticia para o checkout.</p>
+        </div>
+      </section>
+
+      <section class="contact band" id="contato">
+        <div>
+          <p class="eyebrow">Atendimento</p>
+          <h2>Fale com a Vallence Store</h2>
+          <p>Pedidos, tamanhos, drops e suporte da loja online.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/vallencestore_/" target="_blank" rel="noreferrer">Instagram @vallencestore_</a>
+            <a href="https://www.tiktok.com/@vallencestore_" target="_blank" rel="noreferrer">TikTok @vallencestore_</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="https://wa.me/5585985703686" target="_blank" rel="noreferrer">WhatsApp</a>
+          <a class="button secondary" href="https://www.instagram.com/vallencestore_/" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-panel" data-cart-panel aria-label="Carrinho de compras" aria-hidden="true">
+      <div class="cart-panel-inner">
+        <div class="cart-top">
+          <div>
+            <p class="eyebrow">Sacola</p>
+            <h2>Seu pedido</h2>
+          </div>
+          <button type="button" data-cart-close aria-label="Fechar carrinho">X</button>
+        </div>
+
+        <div class="cart-items" data-cart-items>
+          <p class="empty-cart">Sua sacola esta vazia.</p>
+        </div>
+
+        <form class="shipping-form" data-shipping-form>
+          <label for="cep">Calcular Sedex</label>
+          <div class="cep-row">
+            <input id="cep" name="cep" inputmode="numeric" maxlength="9" placeholder="00000-000" data-cep />
+            <button type="submit">OK</button>
+          </div>
+          <p data-shipping-status>Informe o CEP para estimar prazo e frete.</p>
+        </form>
+
+        <div class="cart-summary">
+          <div>
+            <span>Produtos</span>
+            <strong data-subtotal>R$ 0,00</strong>
+          </div>
+          <div>
+            <span>Frete Sedex</span>
+            <strong data-shipping-total>R$ 0,00</strong>
+          </div>
+          <div class="cart-total">
+            <span>Total</span>
+            <strong data-cart-total>R$ 0,00</strong>
+          </div>
+        </div>
+
+        <button class="button primary checkout" type="button" data-checkout-open>Checkout ficticio</button>
+        <a class="button secondary checkout" data-whatsapp-order href="https://wa.me/5585985703686" target="_blank" rel="noreferrer">Finalizar no WhatsApp</a>
+      </div>
+    </aside>
+
+    <section class="checkout-modal" data-checkout-modal aria-hidden="true" aria-label="Checkout ficticio">
+      <div class="checkout-box">
+        <div class="cart-top">
+          <div>
+            <p class="eyebrow">Checkout</p>
+            <h2>Finalizar pedido</h2>
+          </div>
+          <button type="button" data-checkout-close aria-label="Fechar checkout">X</button>
+        </div>
+
+        <form class="checkout-form" data-checkout-form>
+          <label>
+            Nome completo
+            <input name="name" required placeholder="Seu nome" />
+          </label>
+          <label>
+            Telefone
+            <input name="phone" required placeholder="(00) 00000-0000" />
+          </label>
+          <label>
+            Endereco de entrega
+            <input name="address" required placeholder="Rua, numero, bairro e cidade" />
+          </label>
+          <label>
+            Forma de pagamento
+            <select name="payment" required>
+              <option value="Pix">Pix</option>
+              <option value="Cartao de credito">Cartao de credito</option>
+              <option value="Cartao de debito">Cartao de debito</option>
+            </select>
+          </label>
+          <div class="checkout-summary" data-checkout-summary>Adicione itens para continuar.</div>
+          <button class="button primary" type="submit">Gerar pedido ficticio</button>
+          <p data-checkout-status></p>
+        </form>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
